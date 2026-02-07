@@ -1,0 +1,145 @@
+.site_header {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+/* верхняя панель */
+.top_bar {
+    background-color: #1a365d;
+    color: white;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.phone_email{
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.phone_email:hover{
+    color: #d4af37;
+    text-decoration: underline;
+}
+
+.contact_info {
+    display: flex;
+    gap: 30px;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+/* основная секция */
+.main_header {
+    padding: 20px 0;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.main_header .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* логотип */
+.logo h1 {
+    color: #1a365d;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.logo_link {
+    text-decoration: none;
+}
+
+/* навигация */
+.main_navigation {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav_menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav_menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.nav_menu a:hover {
+    color: #d4af37;
+}
+
+@media (max-width: 768px) {
+    /* контакты в столбик */
+    .top_bar .container {
+        justify-content: center;
+    }
+    
+    .contact_info {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+        font-size: 13px;
+    }
+    
+    /* логотип по центру */
+    .main_header .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .logo h1 {
+        font-size: 24px;
+    }
+    
+    /* вертикальный список */
+    .main_navigation {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .nav_menu {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+    
+    .nav_menu a {
+        display: block;
+        padding: 10px;
+        background-color: #f5f5f5;
+        border-radius: 5px;
+        text-align: center;
+    }
+    
+    .nav_menu a:hover {
+        background-color: #1a365d;
+        color: white;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 22px;
+    }
+    
+    .nav_menu a {
+        font-size: 15px;
+        padding: 8px;
+    }
+}
+

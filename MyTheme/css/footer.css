@@ -1,0 +1,157 @@
+.site_footer {
+    background-color: #1a365d;
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 30px;
+}
+
+.footer_content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* контактная информация */
+.footer_contact h3,
+.footer_menu h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.footer_contact p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.footer_contact a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.footer_contact a:hover {
+    color: #d4af37;
+    text-decoration: underline;
+}
+
+/* меню */
+.footer_menu {
+    min-width: 150px;
+}
+
+.footer_nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer_nav li {
+    margin-bottom: 10px;
+}
+
+.footer_nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s;
+}
+
+.footer_nav a:hover {
+    color: #d4af37;
+}
+
+/* нижняя часть  */
+.footer_bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* социальные сети */
+.social_links {
+    display: flex;
+    gap: 15px;
+}
+
+.social_link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.social_link:hover {
+    background-color: #d4af37;
+    transform: translateY(-2px);
+}
+
+.social_icon {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* копирайт */
+.copyright p {
+    margin: 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+@media (max-width: 768px) {
+    .site_footer {
+        padding: 30px 0 20px;
+    }
+    
+    .footer_content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer_contact,
+    .footer_menu {
+        width: 100%;
+    }
+    
+    .footer_bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .social_links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer_contact h3,
+    .footer_menu h3 {
+        font-size: 18px;
+    }
+    
+    .footer_nav a {
+        font-size: 14px;
+    }
+    
+    .social_link {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .copyright p {
+        font-size: 13px;
+    }
+}

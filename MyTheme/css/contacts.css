@@ -1,0 +1,282 @@
+.contacts_page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0px 20px;
+}
+
+.page_title {
+    color: #1a365d;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: 'Playfair Display', serif;
+}
+
+.section_title {
+    color: #1a365d;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* контактная информация */
+.page_contact_info {
+    margin-bottom: 40px;
+}
+
+.contact_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact_box {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.contact_box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact_icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact_label {
+    color: #1a365d;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.contact_text {
+    color: #333;
+    margin: 0;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.contact_text a {
+    color: #1a365d;
+    text-decoration: none;
+}
+
+.contact_text a:hover {
+    color: #d4af37;
+    text-decoration: underline;
+}
+
+/* карта */
+.contact_map {
+    margin: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.map_container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.map_address {
+    text-align: center;
+    color: #313131;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* форма обратной связи */
+.contact_form_section {
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.form_subtitle {
+    color: #313131;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.contact_form {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.form_field {
+    margin-bottom: 20px;
+}
+
+.form_field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #1a365d;
+    font-weight: 500;
+}
+
+/* поля формы */
+.form_input,
+.form_textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    background: white;
+    transition: all 0.3s;
+    box-sizing: border-box;
+}
+
+.form_input:focus,
+.form_textarea:focus {
+    outline: none;
+    border-color: #1a365d;
+    box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.1);
+}
+
+.form_input.error,
+.form_textarea.error {
+    border-color: #dc3545;
+}
+
+.form_textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.field_error {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+    min-height: 20px;
+}
+
+.form_actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submit_btn {
+    background: #1a365d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.submit_btn:hover {
+    background: #d4af37;
+    transform: translateY(-2px);
+}
+
+.form_note {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* сообщение об успехе */
+.success_message {
+    background: #f0f9f0;
+    border: 2px solid #28a745;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    display: none;
+}
+
+.success_icon {
+    background: #28a745;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.success_message h3 {
+    color: #28a745;
+    margin: 0 0 10px 0;
+}
+
+.success_message p {
+    color: #666;
+    margin: 0;
+}
+
+
+@media (max-width: 1000px) {
+    .contact_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .contacts_page {
+        padding: 20px 15px;
+    }
+    
+    .page_title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    
+    .section_title {
+        font-size: 22px;
+    }
+    
+    .contact_grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .contact_box {
+        padding: 15px;
+    }
+    
+    .map_container {
+        padding: 10px;
+    }
+    
+    .contact_form {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .page_title {
+        font-size: 24px;
+    }
+    
+    .form_input,
+    .form_textarea {
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+    
+    .submit_btn {
+        width: 100%;
+        padding: 12px;
+    }
+}

@@ -1,0 +1,388 @@
+.welcome {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    margin-bottom: 60px;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0 0 0 / 0.7);
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+.welcome .container{
+    position: relative;
+    z-index: 1;
+}
+
+.welcome_title {
+    font-size: 42px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-family: 'Playfair Display', serif;
+}
+
+.welcome_subtitle {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.welcome_button {
+    display: inline-block;
+    background-color: #d4af37;
+    color: white;
+    padding: 15px 50px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+.welcome_button:hover {
+    background-color: white;
+    color: #1a365d;
+    transform: translateY(-3px)
+}
+
+/* общие стили секций */
+.section_title {
+    text-align: center;
+    font-size: 36px;
+    color: #1a365d;
+    margin-bottom: 30px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* секция услуг */
+
+.services_section{
+    margin-bottom: 60px;
+}
+
+.services_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+
+.no_services {
+    text-align: center;
+    padding: 60px 20px;
+    color: #373737;
+    font-size: 26px;
+}
+
+/* чмотреть все услуги */
+.all_services_link {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.see_all_button {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: transparent;
+    color: #1a365d;
+    text-decoration: none;
+    border: 2px solid #1a365d;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.see_all_button:hover {
+    background-color: #1a365d;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* новости */
+.news_section{
+    margin-bottom: 60px;
+}
+.news_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom:30px;
+}
+
+.news_card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #d2d2d2;
+}
+
+.news_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-color: #1a365d;
+}
+
+/* заголовок новости */
+.news_title {
+    color: #1a365d;
+    font-size: 20px;
+    margin: 0 0 15px 0;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.news_title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.news_title a:hover {
+    color: #d4af37;
+}
+
+/* анонс новости */
+.news_text {
+    color: #313131;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+/* нижняя часть карточки */
+.news_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.news_date {
+    color: #5e5e5e;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.news_link {
+    color: #1a365d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 6px 15px;
+    border: 1px solid #1a365d;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.news_link:hover {
+    background-color: #1a365d;
+    color: white;
+}
+
+/* ссылка все новости */
+.all_news_link {
+    text-align: center;
+}
+
+/* cообщение об отсутствии новостей */
+.no_news {
+    text-align: center;
+    padding: 60px 20px;
+    color: #777;
+    font-size: 17px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+}
+
+/* секция преимуществ */
+.plus_section {
+    padding: 20px 0;
+    background-color: #f9f9f9;
+    margin-bottom: 60px;
+}
+
+.plus_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.plus_item {
+    text-align: center;
+    padding: 20px;
+}
+
+.plus_icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.plus_title {
+    color: #1a365d;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.plus_text {
+    color: #313131;
+    font-size: 17px;
+}
+
+/* секция "связаться" */
+.contact_section {
+    margin-bottom: 60px;
+}
+
+.contact_section .container{
+    background-color: #1a365d; 
+    color: white;
+    text-align: center;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    max-width: 900px;
+    padding: 50px;
+}
+
+.contact_title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.contact_text {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 768px) {
+    .welcome {
+        padding: 60px 20px;
+    }
+    
+    .welcome_title {
+        font-size: 32px;
+    }
+    
+    .welcome_subtitle {
+        font-size: 18px;
+    }
+    
+    .section_title {
+        font-size: 28px;
+    }
+    
+    .services_grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .service_title {
+        font-size: 20px;
+    }
+    
+    .price_text {
+        font-size: 18px;
+    }
+    
+    .service_button {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .news_grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    .news_card {
+        padding: 25px;
+    }
+    
+    .news_title {
+        font-size: 18px;
+    }
+    
+    .news_excerpt {
+        font-size: 14px;
+    }
+
+    
+    .advantages_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .contact_title {
+        font-size: 26px;
+    }
+
+    
+}
+
+@media (max-width: 480px) {
+    .welcome_title {
+        font-size: 26px;
+    }
+    
+    .welcome_subtitle {
+        font-size: 16px;
+    }
+    
+    .welcome_button,
+    .contact_button {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+    
+    .news_grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .news_footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .news_link {
+        align-self: flex-end;
+    }
+    
+     .services_grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service_footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .service_button {
+        align-self: flex-end;
+    }
+}

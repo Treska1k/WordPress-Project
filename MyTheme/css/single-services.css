@@ -1,0 +1,320 @@
+.service_single_container {
+    max-width: 1200px;
+    padding: 40px 20px;
+}
+
+.service_layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 40px;
+    align-items: start;
+}
+
+/* основной контент */
+.service_main_content {
+    max-width: 800px;
+}
+
+/* заголовок услуги */
+.single_service_title {
+    color: #1a365d;
+    font-size: 36px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    font-family: 'Playfair Display', serif;
+}
+
+/* изображение */
+.service_image_container {
+    margin-bottom: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    height: auto;
+}
+
+.service_image_container img {
+    width: 100%;
+    height: 100%;
+}
+
+/* описание */
+.service_description {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.service_description h2 {
+    color: #1a365d;
+    font-size: 24px;
+    margin: 30px 0 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.service_description_text{
+    color: #313131;
+    font-size: 18px;
+}
+
+/* характеристики */
+.service_features {
+    margin-bottom: 50px;
+    padding: 30px;
+    background-color: rgb(239, 248, 255);
+    border-radius: 10px;
+    border: 1px solid #1a365d;
+}
+
+.section_title {
+    color: #1a365d;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.features_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.feature_item {
+    padding: 12px 0;
+    padding-left: 25px;
+    position: relative;
+    border-bottom: 1px solid #d4d4d4;
+}
+
+.frature_text{
+    color: #313131;
+    font-size: 17px;
+}
+
+
+.feature_item:before {
+    content: "•";
+    color: #d4af37;
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 12px;
+}
+
+/* боковая панель */
+.service_sidebar {
+    position: sticky;
+    top: 40px;
+}
+
+.sidebar_card {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+    text-align: center;
+    border: 1px solid #1a365d;
+}
+
+.sidebar_title {
+    color: #1a365d;
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.sidebar_price {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+.ruble {
+    color: #d4af37;
+    font-size: 24px;
+}
+
+
+.sidebar_order_button {
+    display: block;
+    background-color: #1a365d;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.sidebar_order_button:hover {
+    background-color: #d4af37;
+    transform: translateY(-3px);
+}
+
+.sidebar_note {
+    font-size: 16px;
+    color: #313131;
+    line-height: 1.4;
+}
+
+/* другие услуги */
+.related_services {
+    margin-top: 60px;
+    padding-top: 15px;
+    border-top: 2px solid #d7d7d7;
+}
+
+.related_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.related_card {
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    border: 1px solid rgb(165, 165, 165);
+    background-color: rgb(230, 242, 255);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    transition: all 0.4s ease;
+}
+
+.related_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.related_image_container {
+    margin-bottom: 15px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.related_image_container img {
+    width: 100%;
+    height: 150px;
+    display: block;
+}
+
+.related_title {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.related_title a {
+    color: #1a365d;
+    text-decoration: none;
+}
+
+.related_title a:hover {
+    color: #d4af37;
+}
+
+
+.related_link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1a365d;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border: 2px solid #1a365d;
+}
+
+.related_link:hover {
+    background-color: #215aaa;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.all_services_link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.all_services_link a {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: transparent;
+    color: #1a365d;
+    text-decoration: none;
+    border: 2px solid #1a365d;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.all_services_link a:hover {
+    background-color: #1a365d;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+.no_related {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+@media (max-width: 1000px) {
+    .service_layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .service_sidebar {
+        position: static;
+    }
+    
+    .related_grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .single_service_title {
+        font-size: 32px;
+    }
+    
+    .section_title {
+        font-size: 24px;
+    }
+
+    .service_features {
+        padding: 20px;
+    }
+    
+    .related_grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .single_service_title {
+        font-size: 28px;
+    }
+    
+    .related_grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service_features {
+        padding: 20px 15px;
+    }
+}
